@@ -1,0 +1,4 @@
+[
+  { "id": "item_minor_tonic", "name": "小瓶活力露", "description": "恢复少量 HP。", "kind": "consumable", "price": 20, "effect": { "type": "heal", "amount": 30 } },
+  { "id": "item_calm_leaf", "name": "宁神叶", "description": "解除轻度异常。", "kind": "consumable", "price": 15, "effect": { "type": "cleanse" } }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "job_wayfarer",
+    "name": "旅剑士",
+    "description": "均衡的前线职业，适合学习战斗基础。",
+    "baseStats": { "hp": 34, "mp": 6, "strength": 8, "magic": 3, "defense": 5, "speed": 7 },
+    "skills": ["skill_attack", "skill_focus_cut"]
+  },
+  {
+    "id": "job_guardian",
+    "name": "守卫",
+    "description": "高防御职业，负责保护队友。",
+    "baseStats": { "hp": 42, "mp": 3, "strength": 6, "magic": 2, "defense": 9, "speed": 3 },
+    "skills": ["skill_attack", "skill_guard"]
+  },
+  {
+    "id": "job_mystic",
+    "name": "秘术师",
+    "description": "使用星火与寒光等原创元素术式。",
+    "baseStats": { "hp": 24, "mp": 18, "strength": 3, "magic": 10, "defense": 3, "speed": 5 },
+    "skills": ["skill_attack", "skill_star_spark"]
+  },
+  {
+    "id": "job_healer",
+    "name": "疗愈者",
+    "description": "治疗和净化队伍的后排职业。",
+    "baseStats": { "hp": 28, "mp": 16, "strength": 4, "magic": 8, "defense": 4, "speed": 4 },
+    "skills": ["skill_attack", "skill_mend"]
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "enemy_mudling",
+    "name": "泥团",
+    "description": "星脉异常后出现的黏土生物。",
+    "stats": { "hp": 10, "mp": 0, "strength": 4, "magic": 0, "defense": 2, "speed": 2 },
+    "rewards": { "exp": 4, "jobExp": 1, "gold": 3 }
+  },
+  {
+    "id": "enemy_cave_bat",
+    "name": "洞蝠",
+    "description": "栖息在遗迹入口的飞行小兽。",
+    "stats": { "hp": 14, "mp": 0, "strength": 5, "magic": 0, "defense": 2, "speed": 8 },
+    "rewards": { "exp": 6, "jobExp": 1, "gold": 4 }
+  }
+]

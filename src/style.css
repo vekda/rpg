@@ -1,0 +1,37 @@
+:root {
+  font-family: Inter, 'Microsoft YaHei', system-ui, sans-serif;
+  color: #f7e9cf;
+  background: #090b17;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at top left, rgba(99, 76, 196, 0.35), transparent 34rem),
+    radial-gradient(circle at bottom right, rgba(240, 140, 70, 0.22), transparent 34rem),
+    #090b17;
+}
+
+#app {
+  width: min(100vw, 760px);
+  padding: 20px;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(247, 233, 207, 0.18);
+  border-radius: 22px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+  background: #101423;
+}

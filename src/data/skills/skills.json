@@ -1,0 +1,7 @@
+[
+  { "id": "skill_attack", "name": "攻击", "kind": "physical", "power": 1, "cost": 0, "target": "enemy" },
+  { "id": "skill_focus_cut", "name": "凝神斩", "kind": "physical", "power": 1.45, "cost": 2, "target": "enemy" },
+  { "id": "skill_guard", "name": "守护", "kind": "defense", "power": 0, "cost": 0, "target": "self" },
+  { "id": "skill_star_spark", "name": "星火", "kind": "magic", "element": "fire", "power": 1.5, "cost": 4, "target": "enemy" },
+  { "id": "skill_mend", "name": "微光疗愈", "kind": "healing", "power": 1.2, "cost": 3, "target": "ally" }
+]
